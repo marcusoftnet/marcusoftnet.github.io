@@ -31,7 +31,7 @@ This, my friend, is known as Yak-shaving and has been plaguing worker generally 
 
 > Any apparently useless activity which, by allowing one to overcome intermediate difficulties, allows one to solve a larger problem.
 
-## Yak etymology
+## Yak shaving etymology
 
 This section is written from hearsay, but I kind of love the story.
 
