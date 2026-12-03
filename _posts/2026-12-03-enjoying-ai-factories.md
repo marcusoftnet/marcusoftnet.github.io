@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Working with a software factory and enjoying it"
+title: "Working with an agentic software factory and enjoying it"
 author: "Marcus Hammarberg"
 date: 2026-12-03
  04:00:00
